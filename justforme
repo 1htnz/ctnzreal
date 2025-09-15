@@ -1,0 +1,10 @@
+to make a new post go to the file "posts" then add another file called name "year-month-day-(if applicable 2 if it is the second post of the name day or 3 and so on and so forth)
+and then make a file called "post.json" and in that file use this format:
+
+{
+    "title": "Test Post1",
+    "body": "This is the content of test post1. Is it working?",
+    "datetime": "2025-09-06T22:40:00"
+  }
+
+and then go into "index.json" which is in the "posts" file and then add the name of the first file (year-month-day) and add a comma after the previous one and then add yours in the same format

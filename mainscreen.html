@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CTNZ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div id="loader">
+        <div id="asciiWrapper">
+          <pre id="asciiArt">
+___ _____ _  _ ____
+/ __|_   _| \| |_  /
+|(__  | | | .` |/ / 
+\___| |_| |_|\_/___|
+
+          </pre>
+        </div>
+    </div>
+      
+
+        <main class="wrap" id="siteContent" style="display:none;">
+      
+  <main class="wrap">
+    <header class="header">
+        <a href="#" id="homeLink" class="brand">CTNZ</a>
+      <input id="search" class="search" placeholder="Search posts..." autocomplete="off">
+    </header>
+
+    <section id="frontPage" class="front">
+      <div id="postsContainer" class="grid"></div>
+      <div class="controls">
+        <button id="showAllBtn" class="ghost">Show all</button>
+      </div>
+    </section>
+
+    <section id="postView" class="postview" style="display:none;">
+      <button class="back" id="backBtn">← Back</button>
+      <article id="postCard" class="card">
+        <h1 id="postTitle" class="post-title"></h1>
+        <div id="postMeta" class="meta"></div>
+        <div id="postBody" class="post-body"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
